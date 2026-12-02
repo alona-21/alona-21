@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm interested in Data Analytics and turning raw data into meaningful insights.<br><br>I'm currently developing my skills in SQL, PostgreSQL, and Power BI through hands-on projects involving data cleaning, exploratory analysis, and dashboard development.<br><br>I enjoy exploring datasets, uncovering patterns, and finding ways to communicate insights through data visualization.
+I'm interested in Data Analytics and turning raw data into meaningful insights.<br><br>I'm currently developing my skills in SQL, PostgreSQL, and Power BI through hands-on projects involving data cleaning, exploratory analysis, and dashboard development.<br><br>I enjoy exploring datasets, discovering patterns, and finding ways to communicate insights through data visualization.
 
 
 # 💻 Tech Stack:
